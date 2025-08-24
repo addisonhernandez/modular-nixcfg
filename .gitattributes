@@ -1,0 +1,2 @@
+# Treat flake.lock as a binary blob for diffs
+flake.lock -diff

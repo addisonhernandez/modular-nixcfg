@@ -1,0 +1,18 @@
+# ---> Nix
+# Ignore build outputs from performing a nix-build or `nix build` command
+result
+result-*
+
+.devcontainer/
+.github/
+.vscode/
+
+.env*
+!.env*.example
+
+.direnv/
+
+# Editor configs
+.helix/
+.vscode/
+.zed/
