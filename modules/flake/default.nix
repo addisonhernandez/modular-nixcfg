@@ -10,7 +10,7 @@
 {
   # Enable flake-parts config introspection
   # See: https://flake.parts/options/flake-parts.html#opt-debug
-  # debug = true;
+  debug = true;
 
   imports = [
     # "${self}/modules/home-manager"
@@ -23,6 +23,7 @@
     # ./checks.nix
     ./formatter.nix
     # ./lib.nix
+    ./shell.nix
   ];
 
   systems = import inputs.systems;
