@@ -6,8 +6,10 @@
     treefmt = {
       settings.global = {
         excludes = [
-          "LICENSE"
           "*.example"
+          ".editorconfig"
+          ".gitattributes"
+          "LICENSE"
         ];
         on-unmatched = "info";
       };
