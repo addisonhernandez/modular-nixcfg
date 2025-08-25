@@ -15,6 +15,9 @@
       };
 
       programs = {
+        # json
+        jsonfmt.enable = true;
+
         # justfile
         just.enable = true;
 
