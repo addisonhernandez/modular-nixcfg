@@ -5,7 +5,6 @@ result-*
 
 .devcontainer/
 .github/
-.vscode/
 
 .env*
 !.env*.example
