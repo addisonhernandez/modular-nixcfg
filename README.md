@@ -27,3 +27,4 @@ The config is mostly self-documenting, for those familiar with Nix. For everyone
 
 - Formatter: [treefmt-nix](https://github.com/numtide/treefmt-nix) with options tailored to config files in this repo. Format files on-demand with `nix fmt`.
 - Dev Shell: Enter with `nix develop`. Starts a bash shell with batteries included to lower configuration friction. Additional custom shells can be added with a `devShells.<name>` attribute in the [flake shell module](./modules/flake/shell.nix), and entered with `nix develop <name>`.
+- Library: Functions and snippets reusable across the configuration. Access the custom library via the toplevel argument `self.lib`, and access the nixpkgs library via toplevel `lib`.

@@ -17,12 +17,12 @@
     # "${self}/modules/nixos"
     # "${self}/modules/utils"
 
+    ./lib
     # ./overlays
     # ./packages
 
     # ./checks.nix
     ./formatter.nix
-    # ./lib.nix
     ./shell.nix
   ];
 
@@ -44,7 +44,7 @@
   # - [X] args
   # - [ ] checks
   # - [X] formatter
-  # - [ ] lib
+  # - [X] lib
   # - [ ] overlays
   # - [ ] packages
 }
