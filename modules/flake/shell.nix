@@ -44,6 +44,13 @@
         # Environment variables
         NH_FLAKE = ./.;
         NIXPKGS_ALLOW_UNFREE = 1;
+        NIX_CONFIG = "extra-experimental-features = ${
+          builtins.concatStringsSep " " [
+            "flakes"
+            "nix-command"
+            "pipe-operator"
+          ]
+        }";
       };
     };
 }
