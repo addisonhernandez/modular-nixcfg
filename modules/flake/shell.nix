@@ -1,4 +1,3 @@
-# { self, ... }:
 {
   perSystem =
     { config, pkgs, ... }:
@@ -46,8 +45,12 @@
         NIXPKGS_ALLOW_UNFREE = 1;
         NIX_CONFIG = "extra-experimental-features = ${
           builtins.concatStringsSep " " [
+            "auto-allocate-uids"
+            "cgroups"
             "flakes"
+            "lix-custom-sub-commands"
             "nix-command"
+            "no-url-literals"
             "pipe-operator"
           ]
         }";
