@@ -2,26 +2,21 @@
 #
 # - Bootstraps nixos, darwin, home-manager, and utility modules
 # - Set config-wide settings (`systems`, `pkgs`, formatter, etc.)
-{
-  inputs,
-  # self,
-  ...
-}:
+{ inputs, ... }:
 {
   # Enable flake-parts config introspection
   # See: https://flake.parts/options/flake-parts.html#opt-debug
   debug = true;
 
   imports = [
-    # "${self}/modules/home-manager"
-    # "${self}/modules/nixos"
-    # "${self}/modules/utils"
+    ../../configurations/nixos
+
+    # ../home-manager
+    # ../nixos
 
     ./lib
-    # ./overlays
     # ./packages
 
-    # ./checks.nix
     ./formatter.nix
     ./shell.nix
   ];

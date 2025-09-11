@@ -26,6 +26,8 @@
     catppuccin.url = "github:catppuccin/nix";
     catppuccin.inputs.nixpkgs.follows = "nixpkgs";
 
+    easy-hosts.url = "github:tgirlcloud/easy-hosts";
+
     secrets.url = "git+ssh://git@codeberg.org/addison/secrets.git?ref=main&shallow=1";
     secrets.inputs.agenix.follows = "agenix";
 
