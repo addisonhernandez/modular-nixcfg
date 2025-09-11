@@ -11,9 +11,6 @@
   imports = [
     ../../configurations/nixos
 
-    # ../home-manager
-    # ../nixos
-
     ./lib
     # ./packages
 

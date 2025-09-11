@@ -4,15 +4,12 @@
 
   perSystem = _: {
     treefmt = {
-      settings.global = {
-        excludes = [
-          "*.example"
-          ".editorconfig"
-          ".gitattributes"
-          "LICENSE"
-        ];
-        on-unmatched = "info";
-      };
+      settings.global.excludes = [
+        "*.example"
+        ".editorconfig"
+        ".gitattributes"
+        "LICENSE"
+      ];
 
       programs = {
         # json
@@ -44,9 +41,12 @@
         statix.enable = true;
 
         # shell
-        # fish_indent.enable = true;
-        # shellcheck.enable = true;
+        fish_indent.enable = true;
+        shellcheck.enable = true;
         shfmt.enable = true;
+
+        # toml
+        taplo.enable = true;
 
         # yaml
         yamlfmt = {
