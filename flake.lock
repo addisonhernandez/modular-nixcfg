@@ -187,10 +187,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1755799431,
-        "narHash": "sha256-l3diAkgHcBkPG9Cysa0YJHC4HRZs2XoyTV1XCi91Jtg=",
+        "lastModified": 1758535329,
+        "narHash": "sha256-a3ea1r16SLptuhQJtbyr9GY9sboMr2CSVCWvZUdhnos=",
         "ref": "main",
-        "rev": "3dba715c1b31705cd7b7321b31e0b5fd7634e514",
+        "rev": "8ed8401ff534f5f9405d2ab6d324c6ea3299f8c1",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@codeberg.org/addison/secrets.git"

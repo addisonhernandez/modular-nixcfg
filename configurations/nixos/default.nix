@@ -21,6 +21,7 @@
         path = ./hedgehog;
         tags = [ "laptop" ];
       };
+      iso.class = "iso";
       jeeves = {
         path = ./jeeves;
         tags = [
@@ -39,26 +40,9 @@
     };
 
     shared.modules = [
-      # agenix
-      # catppuccin
-      # editors
-      # firefox
-      # fish
-      # flatpak
-      # fonts
-      # home-manager ?
-      # librewolf
-      # locale
-      # nh
-      # nix
-      # nixpkgs
-      # openssh
-      # pay-respects ?
-      # pipewire
-      # systemd-boot
-      # tailscale
-      # udisks
-      # xserver
+      # agenix catppuccin editors firefox fish flatpak fonts home-manager ?
+      # librewolf locale nh nix nixpkgs openssh pay-respects ? pipewire
+      # systemd-boot tailscale udisks xserver
     ];
     # shared.specialArgs = {};
   };
